@@ -1,0 +1,5 @@
+ultralytics==8.3.176
+ultralytics-thop==2.0.15
+pandas==2.3.1
+matplotlib==3.10.5
+seaborn==0.13.2
