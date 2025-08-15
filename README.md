@@ -6,20 +6,6 @@ This project detects **13 types of Iranian cars** using **YOLOv8** trained on a 
 
 ---
 
-## 📌 Table of Contents  
-1. [Project Overview](#project-overview)  
-2. [Dataset](#dataset)  
-3. [Model Training](#model-training)  
-4. [Using the Pretrained Model](#using-the-pretrained-model)  
-5. [Optional: Train from Scratch](#optional-train-from-scratch)  
-6. [Evaluation](#evaluation)  
-7. [Results](#results)  
-8. [Challenges](#challenges)  
-9. [Future Work](#future-work)  
-10. [Installation](#installation)  
-
----
-
 ## 📖 Project Overview  
 We developed a custom object detection model for 13 popular Iranian car types:
 
@@ -72,7 +58,7 @@ The model was trained on **close-range** images first, then augmented with **rea
 ---
 
 ## 🔹 Train from Scratch
-If you want to train the model from scratch:
+If you want to train the model from scratch(or see [Kaggle Notebook Link](https://www.kaggle.com/code/hosseinmashayekhi/iranian-car-detection-yolov8)):
 
  1. Prepare your dataset in YOLO format with `train/`, `val/`, and `test/` folders.
 
@@ -141,6 +127,10 @@ results[0].save("output.jpg")
 ## 📈 Results
 Example predictions on real-world images:
 
+![photo](./results/realworld/realworld2.jpg)
+![photo2](./results/realworld/realworld7.jpg)
+![photo3](./results/realworld/realworld6.jpg)
+
 ---
 
 ## 📌 Challenges Faced
@@ -163,6 +153,6 @@ Example predictions on real-world images:
 ---
 
 ## 📓 Notebook Access
-- **View on GitHub:** [notebooks/iranian-car_detection-yolov8.ipynb](notebooks/iranian_car_detection_yolov8.ipynb)
+- **View on GitHub:** [notebooks/iranian-car_detection-yolov8.ipynb](notebooks/iranian-car-detection-yolov8.ipynb)
 - **Run on Kaggle (interactive):** [Kaggle Notebook Link](https://www.kaggle.com/code/hosseinmashayekhi/iranian-car-detection-yolov8)
 
