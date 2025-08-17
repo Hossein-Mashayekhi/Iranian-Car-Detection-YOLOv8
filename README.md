@@ -85,13 +85,13 @@ runs/detect/train/weights/best.pt
 ## 📊 Model Evaluation
 **1-Internal Test Set (Dataset test split)**
 
-- mAP@50: **0.89**
+- mAP@50: **0.91**
 
-- mAP@50-95: **0.81**
+- mAP@50-95: **0.82**
 
 - Precision: **91%**
 
-- Recall: **83%**
+- Recall: **84%**
 
 
 **2-Real-World Test Set (Unseen street images)**
